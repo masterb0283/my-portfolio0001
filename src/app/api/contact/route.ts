@@ -64,7 +64,7 @@ export async function POST(req: NextRequest) {
       }
     }
 
-    const toEmail = process.env.CONTACT_TO_EMAIL ?? siteConfig.email;
+    const toEmail = process.env.CONTACT_TO_EMAIL ?? siteConfig.contactInbox;
 
     // 1) Resend, if a key is configured. 2) FormSubmit as a no-key fallback.
     if (await sendWithResend({ toEmail, name, email, subject, message })) {

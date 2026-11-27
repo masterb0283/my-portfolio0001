@@ -7,6 +7,8 @@ export const siteConfig = {
   description:
     "Full stack developer and professional video editor in Osun State, Nigeria. I build responsive websites and web apps from front to back, and edit videos that people actually watch.",
   email: "Boluwatifejoel9@gmail.com",
+  // Where contact-form messages are delivered.
+  contactInbox: "boluwatifejoel9@gmail.com",
   // WhatsApp doubles as the primary phone contact.
   phone: "+234 913 834 5280",
   whatsappNumber: "2349138345280", // digits only, country code first, no leading +/0

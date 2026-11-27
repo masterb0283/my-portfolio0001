@@ -49,6 +49,8 @@ export function Contact() {
           template_id: siteConfig.emailjs.templateId,
           user_id: siteConfig.emailjs.publicKey,
           template_params: {
+            // Recipient. In the EmailJS template, set "To Email" to {{to_email}}.
+            to_email: siteConfig.contactInbox,
             from_name: values.name,
             reply_to: values.email,
             phone: "Not provided",

@@ -18,7 +18,7 @@ export const siteConfig = {
   emailjs: {
     publicKey: "x38zCIeM_ec2tkLIJ",
     serviceId: "service_wsw3bg7",
-    templateId: "template_1sitq0t",
+    templateId: "template_8un14nm",
   },
   // Put your CV at public/resume.pdf, then set this to "/resume.pdf" — the CV buttons appear automatically.
   resumeUrl: "" as string,

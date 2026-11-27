@@ -17,7 +17,7 @@ export const siteConfig = {
   // add your Vercel URL under Account → Security → Allowed origins.
   emailjs: {
     publicKey: "x38zCIeM_ec2tkLIJ",
-    serviceId: "service_jjq8qc1",
+    serviceId: "service_wsw3bg7",
     templateId: "template_1sitq0t",
   },
   // Put your CV at public/resume.pdf, then set this to "/resume.pdf" — the CV buttons appear automatically.

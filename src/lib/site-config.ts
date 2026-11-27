@@ -14,7 +14,7 @@ export const siteConfig = {
   // The public key is meant to be public. If you've restricted domains in EmailJS,
   // add your Vercel URL under Account → Security → Allowed origins.
   emailjs: {
-    publicKey: "eA-UzkSRKBVhm4fK8",
+    publicKey: "x38zCIeM_ec2tkLIJ",
     serviceId: "service_jjq8qc1",
     templateId: "template_1sitq0t",
   },

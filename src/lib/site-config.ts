@@ -12,11 +12,11 @@ export const siteConfig = {
   // WhatsApp doubles as the primary phone contact.
   phone: "+234 913 834 5280",
   whatsappNumber: "2349138345280", // digits only, country code first, no leading +/0
-  // Contact form delivery — same EmailJS account as the old portfolio (Portfol/index.html).
+  // Contact form delivery (EmailJS).
   // The public key is meant to be public. If you've restricted domains in EmailJS,
   // add your Vercel URL under Account → Security → Allowed origins.
   emailjs: {
-    publicKey: "x38zCIeM_ec2tkLIJ",
+    publicKey: "gk9aqno-RVrhcW0Bd",
     serviceId: "service_wsw3bg7",
     templateId: "template_8un14nm",
   },

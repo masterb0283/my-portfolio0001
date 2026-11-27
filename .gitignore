@@ -1,0 +1,15 @@
+/node_modules
+/.next/
+/out/
+/build
+.env
+.env.local
+.DS_Store
+*.pem
+next-env.d.ts
+.vercel
+/prisma/*.db
+
+# local env files and build caches
+.env*.local
+*.tsbuildinfo
